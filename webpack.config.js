@@ -66,6 +66,7 @@ module.exports = [
       port: 4000,
     },
     plugins: [
+      new webpack.IgnorePlugin({ resourceRegExp: /^node:(fs|path)$/ }),
       new webpack.EnvironmentPlugin({
         "process.env.NODE_ENV": "development",
       }),
